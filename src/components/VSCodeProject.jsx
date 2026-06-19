@@ -41,7 +41,6 @@ export default function VSCodeProject({ dataset, tools, brief, goal }) {
   return (
     <div className="card vscode">
       <div className="hd">
-        <span className="ico">🛠</span>
         <span className="t">
           <span className="s">Do it in VS Code</span>
           Local project

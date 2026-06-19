@@ -32,7 +32,7 @@ export default function ModelSelector() {
             </div>
             <p>{l.teaches}</p>
             <div className="foot">
-              {l.dataset && <span className="chip">📊 {l.dataset.name}</span>}
+              {l.dataset && <span className="chip">{l.dataset.name}</span>}
             </div>
           </Link>
         ))}

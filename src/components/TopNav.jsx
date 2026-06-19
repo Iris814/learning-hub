@@ -19,7 +19,7 @@ export default function TopNav() {
         <NavLink to="/glossary">Glossary</NavLink>
       </nav>
       <button className="search-btn" onClick={openSearch} title="Search (⌘K)">
-        🔍 <span className="kbd">⌘K</span>
+        Search <span className="kbd">⌘K</span>
       </button>
     </header>
   )

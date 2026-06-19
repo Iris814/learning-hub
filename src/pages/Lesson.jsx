@@ -82,9 +82,9 @@ export default function Lesson() {
       <div className="lesson-head">
         <div className="row">
           <DifficultyBadge level={l.difficulty} />
-          {l.company && <span className="badge teal">🏢 {l.company}</span>}
+          {l.company && <span className="badge teal">{l.company}</span>}
           {l.companyType && <span className="badge gray">{l.companyType}</span>}
-          {l.isProject && <span className="badge blue">🛠 VS Code project</span>}
+          {l.isProject && <span className="badge blue">VS Code project</span>}
           {l.model && <span className="badge teal">{l.model}</span>}
           <StatusDot status={l.status} />
           <Est minutes={l.estMinutes} />
@@ -189,7 +189,6 @@ export default function Lesson() {
 
       {l.addressesGap && (
         <div className="callout" style={{ marginTop: 24 }}>
-          <span className="i">💡</span>
           <span><strong>Why this matters:</strong> {l.addressesGap}</span>
         </div>
       )}

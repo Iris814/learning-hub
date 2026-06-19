@@ -24,7 +24,7 @@ export default function Glossary() {
     <div>
       <div className="crumbs"><Link to="/">Home</Link><span className="sep">/</span>Glossary</div>
       <span className="iris-label">One concept, three languages</span>
-      <h1 className="page" style={{ marginTop: 8 }}>🔁 Glossary</h1>
+      <h1 className="page" style={{ marginTop: 8 }}>Glossary</h1>
       <p className="lede">The same idea in SQL, pandas, and plain Python — use the SQL you already know as the anchor for the rest.</p>
 
       <div className="card" style={{ overflowX: 'auto', marginTop: 16 }}>

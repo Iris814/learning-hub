@@ -26,7 +26,6 @@ export default function InterviewQA({ questions = [] }) {
   return (
     <div className="qa">
       <div className="qhd">
-        <span>🎯</span>
         <span className="t">Interview prep — {questions.length} question{questions.length > 1 ? 's' : ''}</span>
       </div>
       {questions.map((item, i) => {

@@ -17,10 +17,10 @@ function collect() {
 
 const FILTERS = [
   { key: 'all', label: 'All' },
-  { key: 'python', label: '🐍 Python' },
-  { key: 'ml', label: '🤖 ML' },
-  { key: 'nlp', label: '📝 NLP' },
-  { key: 'sql', label: '🗄️ SQL' },
+  { key: 'python', label: 'Python' },
+  { key: 'ml', label: 'ML' },
+  { key: 'nlp', label: 'NLP' },
+  { key: 'sql', label: 'SQL' },
 ]
 
 export default function Interview() {
@@ -33,7 +33,7 @@ export default function Interview() {
     <div>
       <div className="crumbs"><Link to="/">Home</Link><span className="sep">/</span>Interview Prep</div>
       <span className="iris-label">{total} questions across every section</span>
-      <h1 className="page" style={{ marginTop: 8 }}>🎯 Interview Prep</h1>
+      <h1 className="page" style={{ marginTop: 8 }}>Interview Prep</h1>
       <p className="lede">Every question from every lesson in one place — think out loud, then reveal the model answer. Filter by skill to drill before a screen.</p>
 
       <div className="selector"><div className="filters">

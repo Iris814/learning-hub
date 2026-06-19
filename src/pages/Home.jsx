@@ -22,7 +22,7 @@ export default function Home() {
       </p>
 
       <div className="callout" style={{ margin: '20px 0 8px', maxWidth: 640 }}>
-        <span className="i">🚀</span>
+        <span className="i">▶</span>
         <span>
           <strong>Start here:</strong> the <Link to="/ml" style={{ color: 'var(--iris-accent)', fontWeight: 700 }}>
             ML Model Zoo</Link> — 12 classic models, each a hands-on project with a verified dataset.
