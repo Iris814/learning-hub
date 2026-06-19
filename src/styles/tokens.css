@@ -1,65 +1,82 @@
 /* ============================================================
-   Iris design tokens — the source of truth for the look.
-   Build with var(--iris-*) everywhere. NEVER purple.
+   Iris Learning Hub — 8-bit Pixel Arcade theme.
+   Same --iris-* variable names (so components re-skin for free),
+   reassigned to an arcade palette. Pixel fonts, sharp corners.
    ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
 :root{
-  /* surfaces */
-  --iris-bg:#f5f7f9;
-  --iris-panel:#ffffff;
-  --iris-panel-2:#eef3f6;
-  --iris-border:#e2e9ee;
+  /* surfaces — deep arcade navy */
+  --iris-bg:#10182f;
+  --iris-bg-deep:#0b1122;
+  --iris-panel:#182245;
+  --iris-panel-2:#1d2a55;
+  --iris-border:#2f3f73;
+  --iris-black:#060912;
 
   /* ink */
-  --iris-ink:#15212b;
-  --iris-muted:#5d6b78;
+  --iris-ink:#cfe9ff;
+  --iris-muted:#8da6cf;
 
-  /* brand accents — NEVER purple */
-  --iris-accent:#0d9aa6;     /* teal — primary */
-  --iris-accent-2:#2563eb;   /* blue — secondary */
+  /* arcade accents */
+  --iris-accent:#2dd4bf;     /* teal — primary */
+  --iris-accent-2:#ff5da2;   /* magenta — secondary */
+  --iris-yellow:#ffd23f;     /* coin / highlight */
 
-  /* semantic (these meanings are fixed) */
-  --iris-up:#0fa372;         /* good / increase */
-  --iris-down:#ef4444;       /* alert / decrease */
-  --iris-warn:#f59e0b;       /* caution */
+  /* semantic */
+  --iris-up:#3ddc97;         /* good / increase */
+  --iris-down:#ff5d6c;       /* alert / decrease */
+  --iris-warn:#ffd23f;       /* caution */
 
-  /* categorical chart palette — use in order */
-  --iris-c1:#0d9aa6;
-  --iris-c2:#2563eb;
-  --iris-c3:#f59e0b;
-  --iris-c4:#ec4899;
-  --iris-c5:#64748b;
+  /* categorical (per-track) */
+  --iris-c1:#2dd4bf;
+  --iris-c2:#ff5da2;
+  --iris-c3:#ffd23f;
+  --iris-c4:#8be9fd;
+  --iris-c5:#a3e635;
 
-  /* faint tints — for KPI / accent card backgrounds only */
-  --iris-tint-teal:#edfbfa;
-  --iris-tint-blue:#eef4ff;
-  --iris-tint-amber:#fff8ec;
-  --iris-tint-pink:#fdeff6;
+  /* "tints" repurposed as dark colored card panels (used as full bg) */
+  --iris-tint-teal:#102a2b;
+  --iris-tint-blue:#241433;
+  --iris-tint-amber:#2a2410;
+  --iris-tint-pink:#2a1426;
 
   /* type */
-  --iris-font:-apple-system,'SF Pro Display','Inter','Segoe UI',Roboto,Helvetica,Arial,sans-serif;
-  --iris-mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace;
-  --iris-w-body:500; --iris-w-strong:700; --iris-w-heading:800; --iris-w-display:850;
+  --iris-font:'IBM Plex Mono',ui-monospace,'SF Mono',Menlo,monospace;
+  --iris-pix:'Press Start 2P','IBM Plex Mono',monospace;
+  --iris-mono:'IBM Plex Mono',ui-monospace,'SF Mono',Menlo,Consolas,monospace;
+  --iris-w-body:400; --iris-w-strong:400; --iris-w-heading:400; --iris-w-display:400;
 
-  /* shape & depth */
-  --iris-radius-sm:8px;
-  --iris-radius:14px;
-  --iris-radius-lg:18px;
+  /* shape & depth — sharp pixel corners, hard offset shadow */
+  --iris-radius-sm:0px;
+  --iris-radius:0px;
+  --iris-radius-lg:0px;
   --iris-gap:16px;
   --iris-maxw:1180px;
-  --iris-shadow:0 1px 3px rgba(20,40,60,.07),0 8px 24px rgba(20,40,60,.06);
+  --iris-shadow:4px 4px 0 0 var(--iris-black);
 }
 
 *{box-sizing:border-box}
 html,body,#root{height:100%}
 body{
   margin:0;
-  background:var(--iris-bg);
+  background:
+    radial-gradient(900px 460px at 84% -6%, rgba(45,212,191,.10), transparent 60%),
+    radial-gradient(760px 380px at 6% 2%, rgba(255,93,162,.08), transparent 55%),
+    var(--iris-bg);
   color:var(--iris-ink);
   font-family:var(--iris-font);
-  font-weight:var(--iris-w-body);
-  line-height:1.5;
+  font-size:15px;
+  line-height:1.6;
   -webkit-font-smoothing:antialiased;
+}
+/* subtle CRT scanlines over everything */
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+  background:repeating-linear-gradient(to bottom, rgba(0,0,0,0) 0 2px, rgba(0,0,0,.10) 3px 4px);
+  mix-blend-mode:multiply;
 }
 a{color:inherit;text-decoration:none}
 .iris-num{font-variant-numeric:tabular-nums}
-.iris-label{font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase;color:var(--iris-muted)}
+.iris-label{font-family:var(--iris-pix);font-size:9px;letter-spacing:.06em;text-transform:uppercase;color:var(--iris-muted);line-height:1.6}
+::selection{background:var(--iris-accent);color:var(--iris-bg-deep)}

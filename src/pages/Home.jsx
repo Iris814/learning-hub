@@ -12,9 +12,9 @@ export default function Home() {
 
   return (
     <div>
-      <span className="iris-label">Personal learning hub</span>
+      <span className="iris-label">★ Player 1 · Iris — insert coin</span>
       <h1 className="page" style={{ marginTop: 8 }}>
-        Learn by doing — Python, ML, NLP & SQL.
+        Learn by doing — Python, ML, NLP & SQL.<span className="blink">_</span>
       </h1>
       <p className="lede">
         One place for everything I'm learning, built to make me interview-ready. Concepts run live
@@ -32,7 +32,7 @@ export default function Home() {
 
       <div className="progress-card card">
         <div className="progress-top">
-          <span className="iris-label">Your progress</span>
+          <span className="iris-label">Your XP</span>
           <span className="iris-num progress-pct">{doneCount} / {total} · {pct}%</span>
         </div>
         <div className="progress-bar"><div className="progress-fill" style={{ width: `${pct}%` }} /></div>
