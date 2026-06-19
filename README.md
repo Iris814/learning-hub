@@ -1,33 +1,86 @@
-# Learning Hub — Iris
+<div align="center">
 
-A personal, interactive learning hub for **Python · ML · NLP · SQL**, built to be interview-ready.
-Concepts run live in the browser; heavier models are guided VS Code projects on real Kaggle data.
+# 🕹️ Learning Hub
 
-## Run locally
+### Learn by doing — Python · ML · NLP · SQL
+
+An interactive, gamified learning hub where you **run real code in the browser**, build classic ML models as guided VS Code projects, and drill **real interview questions** asked by fintech & tech companies. Built as a personal study tool *and* a portfolio piece — wrapped in an 8-bit pixel-arcade theme.
+
+[![▶ Live Demo](https://img.shields.io/badge/▶_PLAY-Live_Demo-2dd4bf?style=for-the-badge&labelColor=10182f)](https://iris814.github.io/learning-hub/)
+&nbsp;
+![React](https://img.shields.io/badge/React-19-2dd4bf?style=for-the-badge&labelColor=10182f)
+![Vite](https://img.shields.io/badge/Vite-8-ffd23f?style=for-the-badge&labelColor=10182f)
+![Pyodide](https://img.shields.io/badge/Python-Pyodide-ff5da2?style=for-the-badge&labelColor=10182f)
+![DuckDB](https://img.shields.io/badge/SQL-DuckDB_WASM-ffd23f?style=for-the-badge&labelColor=10182f)
+
+**▶ [iris814.github.io/learning-hub](https://iris814.github.io/learning-hub/)** &nbsp;·&nbsp; no install, runs entirely in your browser
+
+</div>
+
+---
+
+## What is this?
+
+A single home for everything I'm learning across four disciplines — **115 lessons & questions** — designed to make me interview-ready. The twist: it's not a passive reading site. **Concepts run live in the browser** (real Python via Pyodide, real SQL via DuckDB-WASM), heavier models are guided **VS Code projects on verified Kaggle datasets**, and progress is tracked as **XP** so finishing lessons levels you up.
+
+## ✨ Highlights
+
+| | |
+|---|---|
+| 🐍 **Run Python in the browser** | A real interpreter (numpy / pandas / scikit-learn / matplotlib) — edit, run, see output *and* plots, no setup |
+| 🗄️ **Run SQL in the browser** | DuckDB-WASM with a seeded sample schema — practice window functions live and see result tables |
+| 🤖 **Live churn predictor** | Drag sliders → watch the predicted probability and per-feature contributions update in real time |
+| 🎯 **Real interview questions** | 43 SQL questions actually asked by Stripe, PayPal, Robinhood, Amazon, Meta, Airbnb, Uber & more — every one **source-linked** |
+| 🧩 **Model selector** | "Which model when?" — filter by problem type, jump to the matching hands-on project |
+| 📈 **XP & progress** | Mark lessons complete, level up, track your run — saved locally |
+| ⌘K **Instant search** | Fuzzy-find any lesson or question from anywhere |
+
+## 🎮 The four tracks
+
+- **🐍 Python (27)** — from reading code to *writing* long, structured programs, plus coding-interview patterns
+- **🤖 Machine Learning (26)** — concepts in-browser + a **12-model classic zoo** you build in VS Code (Linear/Logistic/KNN/Naive Bayes/Trees/Random Forest/XGBoost/SVM/K-Means/PCA), each on a verified Kaggle dataset
+- **📝 NLP & Deep Learning (19)** — zero to Transformers: text → TF-IDF → embeddings → PyTorch → BERT
+- **🗄️ SQL (43)** — a hard, window-heavy interview bank of real, source-linked company questions + a runnable practice playground
+
+Every lesson follows the same loop: **Learn → See it (runnable example) → Now you (exercise + solution) → Key takeaways → Interview Q&A.**
+
+## 🛠️ Tech stack
+
+`React 19` · `React Router` · `Vite` · plain CSS (8-bit pixel-arcade theme) · `Pyodide` (in-browser Python) · `DuckDB-WASM` + `Apache Arrow` (in-browser SQL) · `CodeMirror 6` (editors) · deployed on **GitHub Pages** via GitHub Actions. No backend — everything runs client-side.
+
+## 🚀 Run locally
+
 ```bash
+git clone https://github.com/Iris814/learning-hub.git
+cd learning-hub
 npm install
-npm run dev      # http://localhost:5173 (or 5180 via the preview config)
+npm run dev        # http://localhost:5173
 ```
 
-## Build
 ```bash
-npm run build    # outputs to dist/
-npm run preview  # serve the production build
+npm run build      # production build -> dist/
+npm run preview    # preview the production build
 ```
 
-## Deploy
-Static SPA — deploys anywhere. Config included for both:
-- **Vercel:** `npx vercel` (uses `vercel.json` for SPA routing). Or connect the repo at vercel.com.
-- **Netlify:** drag `dist/` to app.netlify.com, or `npx netlify deploy --prod --dir=dist` (uses `public/_redirects`).
+## 📦 Project structure
 
-## What's inside
-- **115 lessons/questions** across 4 sections (`src/data/curriculum.js`).
-- **Live runtimes:** Python via Pyodide (`src/runtime/pyodideClient.js`), SQL via DuckDB-WASM with seeded sample tables (`src/runtime/duckdbClient.js`).
-- **Authored teaching bodies** (teach → runnable example → exercise → solution → Q&A) in `src/data/lessonBodies.js`.
-- **ML Model Zoo:** 12 VS Code projects, each with a verified Kaggle dataset.
-- **SQL:** 43 real, source-linked interview questions from fintech/tech companies + a runnable pattern playground.
-- **Extras:** interactive churn predictor, model selector, ⌘K search, progress tracking (localStorage), unified Interview Prep page, and a SQL↔pandas↔Python glossary.
+```
+src/
+├─ data/          curriculum.js (115 lessons) · lessonBodies.js · sqlStarters.js
+├─ runtime/       pyodideClient.js · duckdbClient.js (seeded sample schema)
+├─ components/    PythonCell · SqlCell · ChurnDemo · ModelSelector · SearchDialog · …
+├─ pages/         Home · Section · Lesson · Interview · Glossary
+└─ styles/        tokens.css (arcade palette + pixel fonts) · app.css
+```
 
-## Stack
-Vite + React + React Router, plain CSS with the Iris brand tokens (`src/styles/tokens.css`).
-No backend — everything runs client-side.
+## 🗺️ Status & roadmap
+
+- ✅ All 4 sections authored (115 lessons/questions), live Python & SQL runtimes, churn demo, search, XP progress, interview & glossary pages
+- ✅ 8-bit pixel-arcade theme with readable mono body + tasteful animations
+- ⏭️ Deeper PyTorch lessons run locally (in-browser is for the lighter, browser-safe libraries)
+
+---
+
+<div align="center">
+<sub>Built by <b>Iris</b> — learning by doing. ♥♥♥ &nbsp;·&nbsp; <a href="https://iris814.github.io/learning-hub/">▶ Press start</a></sub>
+</div>
