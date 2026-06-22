@@ -32,7 +32,7 @@ export default function Home() {
 
       <div className="progress-card card">
         <div className="progress-top">
-          <span className="iris-label">Your XP</span>
+          <span className="iris-label">Your progress</span>
           <span className="iris-num progress-pct">{doneCount} / {total} · {pct}%</span>
         </div>
         <div className="progress-bar"><div className="progress-fill" style={{ width: `${pct}%` }} /></div>

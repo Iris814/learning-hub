@@ -4,7 +4,7 @@
 
 ### Learn by doing — Python · ML · NLP · SQL
 
-An interactive, gamified learning hub where you **run real code in the browser**, build classic ML models as guided VS Code projects, and drill **real interview questions** asked by fintech & tech companies. Built as a personal study tool *and* a portfolio piece — wrapped in an 8-bit pixel-arcade theme.
+An interactive learning hub where you **run real code in the browser**, build classic ML models as guided VS Code projects, and drill **real interview questions** asked by fintech & tech companies. Built as a personal study tool *and* a portfolio piece — wrapped in an 8-bit pixel-arcade theme.
 
 [![Live Demo](https://img.shields.io/badge/PLAY-Live_Demo-2dd4bf?style=for-the-badge&labelColor=10182f)](https://iris814.github.io/learning-hub/)
 &nbsp;
@@ -21,7 +21,7 @@ An interactive, gamified learning hub where you **run real code in the browser**
 
 ## What is this?
 
-A single home for everything I'm learning across four disciplines — **115 lessons & questions** — designed to make me interview-ready. The twist: it's not a passive reading site. **Concepts run live in the browser** (real Python via Pyodide, real SQL via DuckDB-WASM), heavier models are guided **VS Code projects on verified Kaggle datasets**, and progress is tracked as **XP** so finishing lessons levels you up.
+A single home for everything I'm learning across four disciplines — **115 lessons & questions** — designed to make me interview-ready. The twist: it's not a passive reading site. **Concepts run live in the browser** (real Python via Pyodide, real SQL via DuckDB-WASM), heavier models are guided **VS Code projects on verified Kaggle datasets**, and completed lessons are **tracked locally** so you can see how far you've gotten.
 
 ## Highlights
 
@@ -32,7 +32,7 @@ A single home for everything I'm learning across four disciplines — **115 less
 | **Live churn predictor** | Drag sliders → watch the predicted probability and per-feature contributions update in real time |
 | **Real interview questions** | 43 SQL questions actually asked by Stripe, PayPal, Robinhood, Amazon, Meta, Airbnb, Uber & more — every one **source-linked** |
 | **Model selector** | "Which model when?" — filter by problem type, jump to the matching hands-on project |
-| **XP & progress** | Mark lessons complete, level up, track your run — saved locally |
+| **Progress tracking** | Mark lessons complete and see how far you've gotten — saved locally |
 | **Instant search** | Fuzzy-find any lesson or question from anywhere (`Cmd/Ctrl + K`) |
 
 ## The four tracks
@@ -75,7 +75,7 @@ src/
 
 ## Status & roadmap
 
-- All 4 sections authored (115 lessons/questions), live Python & SQL runtimes, churn demo, search, XP progress, interview & glossary pages
+- All 4 sections authored (115 lessons/questions), live Python & SQL runtimes, churn demo, search, progress tracking, interview & glossary pages
 - 8-bit pixel-arcade theme with a readable monospace body + tasteful animations
 - Deeper PyTorch lessons run locally (in-browser is for the lighter, browser-safe libraries)
 
